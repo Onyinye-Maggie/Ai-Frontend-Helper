@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Frontend Helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar Component -->
+<nav class="navbar">
+<h2>AI Frontend Helper</h2>
+<ul>
+<li>Home</li>
+<li>Components</li>
+<li>Contact</li>
+</ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+<h1>Generate UI Components with AI</h1>
+<p>Type a component name and AI will generate it.</p>
+
+<input type="text" id="prompt" placeholder="Example: card, form, button">
+<button onclick="generateComponent()">Generate</button>
+</section>
+
+<!-- Generated Component Appears Here -->
+<div id="result"></div>
+
+</body>
+<script src="script.js"></script>
+</html>
